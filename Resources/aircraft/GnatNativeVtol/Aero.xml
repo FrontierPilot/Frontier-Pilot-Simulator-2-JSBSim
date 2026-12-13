@@ -84,7 +84,7 @@
 			</abs>																							
 			<property>metrics/Sw-sqft</property>																							
 			<property>metrics/cbarw-ft</property>																							
-			<value>	-62.0001	</value>	<!-- imperial system -->																				
+			<value>	-43.8091	</value>	<!-- imperial system -->																				
 		</product>																								
 	</function>																									
 </axis>																										
@@ -100,7 +100,7 @@
 			</abs>																							
 			<property>metrics/Sw-sqft</property>																							
 			<property>metrics/bw-ft</property>																							
-			<value>	-4.8712	</value>	<!-- imperial system -->																				
+			<value>	-3.2633	</value>	<!-- imperial system -->																				
 		</product>																								
 	</function>																									
 </axis>																										
@@ -116,7 +116,7 @@
 			</abs>																							
 			<property>metrics/Sw-sqft</property>																							
 			<property>metrics/bw-ft</property>																							
-			<value>	-3.8750	</value>	<!-- imperial system -->																				
+			<value>	-2.7381	</value>	<!-- imperial system -->																				
 		</product>																								
 	</function>																									
 </axis>																										
