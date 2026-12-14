@@ -154,24 +154,13 @@
 			"actionName": "Throttle",
 			"configs": [
 				{
-					"bindingTarget": "AnalogAsDigital",
+					"bindingTarget": "Analog",
 					"inputType": "Axis",
 					"inputIndex": 5,
 					"subIndex": "",
 					"modifiers":
 					{
 						"normalizeRange": "true"
-					}
-				},
-				{
-					"bindingTarget": "AnalogAsDigital",
-					"inputType": "Axis",
-					"inputIndex": 4,
-					"subIndex": "",
-					"modifiers":
-					{
-						"normalizeRange": "true",
-						"invert": "true"
 					}
 				}
 			]

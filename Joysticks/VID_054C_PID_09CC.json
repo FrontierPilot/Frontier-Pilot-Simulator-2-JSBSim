@@ -154,24 +154,13 @@
 			"actionName": "Throttle",
 			"configs": [
 				{
-					"bindingTarget": "AnalogAsDigital",
+					"bindingTarget": "Analog",
 					"inputType": "Axis",
 					"inputIndex": 5,
 					"subIndex": "",
 					"modifiers":
 					{
 						"normalizeRange": "true"
-					}
-				},
-				{
-					"bindingTarget": "AnalogAsDigital",
-					"inputType": "Axis",
-					"inputIndex": 4,
-					"subIndex": "",
-					"modifiers":
-					{
-						"normalizeRange": "true",
-						"invert": "true"
 					}
 				}
 			]
@@ -195,9 +184,9 @@
 			"configs": [
 				{
 					"bindingTarget": "Digital",
-					"inputType": "Button",
-					"inputIndex": 11,
-					"subIndex": "",
+					"inputType": "Hat",
+					"inputIndex": 0,
+					"subIndex": "Up",
 					"modifiers":
 					{
 					}
@@ -209,9 +198,9 @@
 			"configs": [
 				{
 					"bindingTarget": "Digital",
-					"inputType": "Button",
-					"inputIndex": 12,
-					"subIndex": "",
+					"inputType": "Hat",
+					"inputIndex": 0,
+					"subIndex": "Down",
 					"modifiers":
 					{
 					}
