@@ -58,6 +58,7 @@
 		<spring_coeff unit="N/M">				10000	</spring_coeff>																		
 		<damping_coeff unit="N/M/SEC">				800	</damping_coeff>																		
 		<damping_coeff_rebound unit="N/M/SEC"> 					500	 </damping_coeff_rebound>																	
+		<brake_group>			RIGHT	</brake_group>																			
 		<retractable>0</retractable>																							
 	</contact>																								
 																									
@@ -73,6 +74,7 @@
 		<spring_coeff unit="N/M">				10000.00	</spring_coeff>																		
 		<damping_coeff unit="N/M/SEC">				800.00	</damping_coeff>																		
 		<damping_coeff_rebound unit="N/M/SEC"> 					500.00	 </damping_coeff_rebound>																	
+		<brake_group>			LEFT	</brake_group>																			
 		<retractable>0</retractable>																							
 	</contact>																								
 																									
@@ -88,6 +90,7 @@
 		<spring_coeff unit="N/M">				10000.00	</spring_coeff>																		
 		<damping_coeff unit="N/M/SEC">				800.00	</damping_coeff>																		
 		<damping_coeff_rebound unit="N/M/SEC"> 					500.00	 </damping_coeff_rebound>																	
+		<brake_group>			RIGHT	</brake_group>																			
 		<retractable>0</retractable>																							
 	</contact>																								
 																									
@@ -103,6 +106,7 @@
 		<spring_coeff unit="N/M">				10000.00	</spring_coeff>																		
 		<damping_coeff unit="N/M/SEC">				800.00	</damping_coeff>																		
 		<damping_coeff_rebound unit="N/M/SEC"> 					500.00	 </damping_coeff_rebound>																	
+		<brake_group>			LEFT	</brake_group>																			
 		<retractable>0</retractable>																							
 	</contact>																								
 																									
